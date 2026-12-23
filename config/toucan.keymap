@@ -98,7 +98,7 @@
         ROGUE_NUM {
             display-name = "ROGUE_NUM";
             bindings = <
-  &trans  &trans  &kp KP_7  &kp KP_8  &kp KP_9  &trans  &trans  &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &trans  &to 0  &trans  &trans  &kp KP_4  &kp KP_5  &kp KP_6  &trans  &trans  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &trans  &trans  &trans  &trans  &kp KP_1  &kp KP_2  &kp KP_3  &trans  &trans  &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &trans  &trans  &trans  &kp KP_0  &trans  &trans  &kp NUMBER_0  &trans
+  &trans  &trans  &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &trans  &trans  &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &trans  &to 0  &trans  &trans  &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &trans  &trans  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &trans  &trans  &trans  &trans  &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3  &trans  &trans  &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &trans  &trans  &trans  &kp KP_NUMBER_0  &trans  &trans  &kp NUMBER_0  &trans
             >;
         };
 
