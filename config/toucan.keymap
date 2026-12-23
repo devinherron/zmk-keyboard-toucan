@@ -91,7 +91,7 @@
         ROGUE {
             display-name = "ROGUE";
             bindings = <
-&kp NUMBER_1  &kp Q  &kp W  &kp E  &kp R  &kp T  &kp Y  &kp U  &kp I  &kp O  &kp P  &kp NUMBER_4  &kp NUMBER_2  &kp A  &kp S  &kp D  &kp F  &kp G  &kp H  &kp J  &kp K  &kp L  &kp SEMICOLON  &kp NUMBER_5  &mt LCTRL NUMBER_3  &kp Z  &kp X  &kp C  &kp V  &kp B  &kp N  &kp M  &kp COMMA  &kp PERIOD  &kp SLASH  &mt RIGHT_SHIFT NUMBER_6  &kp ENTER  &kp SPACE  &tog 8  &kp TAB  &kp ESCAPE  &kp BACKSPACE
+&kp MINUS  &kp Q  &kp W  &kp E  &kp R  &kp T  &kp Y  &kp U  &kp I  &kp O  &kp P  &kp EQUAL  &kp LCTRL  &kp A  &kp S  &kp D  &kp F  &kp G  &kp H  &kp J  &kp K  &kp L  &kp SEMICOLON  &kp RIGHT_ALT  &kp LEFT_SHIFT  &kp Z  &kp X  &kp C  &kp V  &kp B  &kp N  &kp M  &kp COMMA  &kp PERIOD  &kp SLASH  &mt RIGHT_SHIFT ASTERISK  &kp ENTER  &kp SPACE  &tog 8  &kp TAB  &kp ESCAPE  &kp BACKSPACE
             >;
         };
 
